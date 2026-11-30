@@ -20,5 +20,8 @@ __pycache__/
 03_Transcribe_Audio/processed_files_log_gpu.csv
 03_Transcribe_Audio/processed_files_log_standard.csv
 
+# Ignore personal recordings
+03_Transcribe_Audio/Madison_Prep
+
 # Ignore local folder
 Local/
